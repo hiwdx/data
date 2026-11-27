@@ -1,68 +1,58 @@
 {
-  "generated_at": "2026-11-26T21:11:41+08:00",
-  "checked_at": "2026-11-26T21:11:41+08:00",
-  "data_updated_at": "2026-11-17 20:29:52",
-  "source_status": "stale_fallback",
+  "generated_at": "2026-11-27T21:09:37+08:00",
+  "checked_at": "2026-11-27T21:09:37+08:00",
+  "data_updated_at": "2026-11-27 21:09:36",
+  "source_status": "live",
   "is_market_open": false,
   "etfs": [
     {
       "code": "513100",
       "name": "纳指 ETF",
-      "price": 2.166,
-      "iopv": 1.818,
-      "premium_pct": 19.14,
-      "updated": "2026-11-17 20:29:52",
-      "checked_at": "2026-11-26 21:11:40",
-      "stale": true,
+      "price": 2.108,
+      "iopv": 1.7407,
+      "premium_pct": 21.1,
+      "updated": "2026-11-27 21:09:36",
       "signal": "danger"
     },
     {
       "code": "513500",
       "name": "标普 ETF",
-      "price": 2.573,
-      "iopv": 2.3554,
-      "premium_pct": 9.24,
-      "updated": "2026-11-17 20:29:52",
-      "checked_at": "2026-11-26 21:11:40",
-      "stale": true,
-      "signal": "caution"
+      "price": 2.543,
+      "iopv": 2.2788,
+      "premium_pct": 11.59,
+      "updated": "2026-11-27 21:09:36",
+      "signal": "danger"
     },
     {
       "code": "513180",
       "name": "恒生科技 ETF",
-      "price": 0.472,
-      "iopv": 0.4698,
-      "premium_pct": 0.47,
-      "updated": "2026-11-17 20:29:52",
-      "checked_at": "2026-11-26 21:11:40",
-      "stale": true,
+      "price": 0.454,
+      "iopv": 0.4539,
+      "premium_pct": 0.02,
+      "updated": "2026-11-27 21:09:36",
       "signal": "neutral"
     },
     {
       "code": "513880",
       "name": "日经225 ETF",
-      "price": 1.903,
-      "iopv": 1.8204,
-      "premium_pct": 4.54,
-      "updated": "2026-11-17 20:29:52",
-      "checked_at": "2026-11-26 21:11:40",
-      "stale": true,
+      "price": 1.873,
+      "iopv": 1.8039,
+      "premium_pct": 3.83,
+      "updated": "2026-11-27 21:09:36",
       "signal": "neutral"
     },
     {
       "code": "518880",
       "name": "黄金 ETF",
-      "price": 7.897,
-      "iopv": 7.9115,
-      "premium_pct": -0.18,
-      "updated": "2026-11-17 20:29:52",
-      "checked_at": "2026-11-26 21:11:40",
-      "stale": true,
+      "price": 7.441,
+      "iopv": 7.4567,
+      "premium_pct": -0.21,
+      "updated": "2026-11-27 21:09:36",
       "signal": "safe"
     }
   ],
   "southbound": {
-    "net_buy": -213.51,
-    "updated": "2026-11-26 21:11:41"
+    "net_buy": 45.87,
+    "updated": "2026-11-27 21:09:37"
   }
 }
